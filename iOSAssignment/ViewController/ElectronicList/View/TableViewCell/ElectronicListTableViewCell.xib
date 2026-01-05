@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="24412" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24405"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" reuseIdentifier="ElectronicListTableViewCell" rowHeight="90" id="KGk-i7-Jjw" customClass="ElectronicListTableViewCell" customModule="iOSAssignment" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="368" height="113"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="368" height="113"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="4wi-jc-ihv">
+                        <rect key="frame" x="16" y="16" width="60" height="60"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="60" id="fpU-o7-PXN"/>
+                            <constraint firstAttribute="width" constant="60" id="hwh-ab-jgR"/>
+                        </constraints>
+                    </imageView>
+                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="3" translatesAutoresizingMaskIntoConstraints="NO" id="3Cx-Of-1ip">
+                        <rect key="frame" x="93" y="15.999999999999996" width="63.666666666666657" height="36.666666666666657"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Title" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="m2x-Ut-pgL">
+                                <rect key="frame" x="0.0" y="0.0" width="63.666666666666664" height="19.333333333333332"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="description" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="4" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="oA2-fh-ZpB">
+                                <rect key="frame" x="0.0" y="22.333333333333336" width="63.666666666666664" height="14.333333333333336"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="12"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                    </stackView>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="category" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="3Tu-tQ-o5q">
+                        <rect key="frame" x="93" y="58.666666666666657" width="42.666666666666657" height="38.333333333333343"/>
+                        <fontDescription key="fontDescription" type="system" pointSize="10"/>
+                        <nil key="textColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="₹" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="yMg-fo-oka">
+                        <rect key="frame" x="345.33333333333331" y="72" width="6.6666666666666856" height="12"/>
+                        <fontDescription key="fontDescription" type="system" pointSize="10"/>
+                        <nil key="textColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="yMg-fo-oka" firstAttribute="centerY" secondItem="3Tu-tQ-o5q" secondAttribute="centerY" id="13R-LV-XrV"/>
+                    <constraint firstItem="3Tu-tQ-o5q" firstAttribute="leading" secondItem="3Cx-Of-1ip" secondAttribute="leading" id="8Pw-by-SmG"/>
+                    <constraint firstItem="3Tu-tQ-o5q" firstAttribute="top" secondItem="3Cx-Of-1ip" secondAttribute="bottom" constant="6" id="G4p-aa-Pao"/>
+                    <constraint firstAttribute="bottom" secondItem="3Tu-tQ-o5q" secondAttribute="bottom" constant="16" id="MpS-sV-Gzj"/>
+                    <constraint firstItem="3Cx-Of-1ip" firstAttribute="leading" secondItem="4wi-jc-ihv" secondAttribute="trailing" constant="17" id="VXy-zn-5hB"/>
+                    <constraint firstItem="4wi-jc-ihv" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="16" id="ech-QM-j3A"/>
+                    <constraint firstAttribute="trailing" secondItem="yMg-fo-oka" secondAttribute="trailing" constant="16" id="lzK-Aq-XF8"/>
+                    <constraint firstItem="3Cx-Of-1ip" firstAttribute="top" secondItem="4wi-jc-ihv" secondAttribute="top" id="mv1-el-4Ge"/>
+                    <constraint firstItem="yMg-fo-oka" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="3Tu-tQ-o5q" secondAttribute="trailing" constant="8" id="q16-Bx-ANm"/>
+                    <constraint firstItem="4wi-jc-ihv" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="16" id="rH6-eK-E8X"/>
+                    <constraint firstAttribute="trailing" relation="greaterThanOrEqual" secondItem="3Cx-Of-1ip" secondAttribute="trailing" constant="16" id="vwO-gM-wHO"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <inset key="separatorInset" minX="16" minY="0.0" maxX="16" maxY="0.0"/>
+            <connections>
+                <outlet property="categoryLabel" destination="3Tu-tQ-o5q" id="IPG-bM-HdD"/>
+                <outlet property="descriptionLabel" destination="oA2-fh-ZpB" id="TqF-Zt-ECR"/>
+                <outlet property="priceLabel" destination="yMg-fo-oka" id="8Hd-RE-8bf"/>
+                <outlet property="productImageView" destination="4wi-jc-ihv" id="3Zx-Mo-2la"/>
+                <outlet property="titleLabel" destination="m2x-Ut-pgL" id="thE-Mb-oOX"/>
+            </connections>
+            <point key="canvasLocation" x="15.267175572519083" y="157.3943661971831"/>
+        </tableViewCell>
+    </objects>
+</document>
